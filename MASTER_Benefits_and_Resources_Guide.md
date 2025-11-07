@@ -9,14 +9,14 @@ This is an incredibly difficult time, but there is financial support available. 
 
 ## Quick Reference: What Benefits Apply
 
-### For the Person Who Is Ill (Mother-in-law)
+### For the Person Who Is Ill 
 
 | Benefit | What It Is | Weekly Amount | Priority |
 |---------|-----------|---------------|----------|
 | **PIP** | Personal Independence Payment - help with daily living and mobility costs | £28.70 - £184.30/week (depending on needs) | **HIGH - Apply ASAP** |
 | **ESA** | Employment and Support Allowance - financial support when unable to work | £92.05 - £140.55/week | **HIGH - Apply ASAP** |
 
-### For the Carer (Father-in-law)
+### For the Carer 
 
 | Benefit | What It Is | Weekly/Monthly Amount | Priority |
 |---------|-----------|----------------------|----------|
@@ -38,17 +38,17 @@ This is an incredibly difficult time, but there is financial support available. 
 
 Complete information about each benefit is available in separate documents:
 
-1. **[PIP_Information_Sheet.md](PIP_Information_Sheet.md)** - Everything about Personal Independence Payment
+1. **[PIP Information Sheet](pip-guide.html)** - Everything about Personal Independence Payment
    - Current rates, eligibility, how to apply
    - What to expect during assessment
    - Tips for a successful application
 
-2. **[ESA_Information_Sheet.md](ESA_Information_Sheet.md)** - Employment and Support Allowance guide
+2. **[ESA Information Sheet](esa-guide.html)** - Employment and Support Allowance guide
    - Types of ESA and which one applies
    - Work Capability Assessment explained
    - How ESA works with other benefits
 
-3. **[Carers_Support_Information_Sheet.md](Carers_Support_Information_Sheet.md)** - Complete carer's support guide
+3. **[Carers Support Information Sheet](carers-guide.html)** - Complete carer's support guide
    - Carer's Allowance details and eligibility
    - Employment rights before leaving work
    - Additional support available for carers
@@ -59,13 +59,13 @@ Complete information about each benefit is available in separate documents:
 
 ### Immediate Actions (This Week)
 
-**For Mother-in-law:**
+**For Patient:**
 1. ☐ Call PIP helpline: **0800 917 2222** to start PIP claim
 2. ☐ Call ESA helpline: **0800 055 6688** to start ESA claim
 3. ☐ Contact Macmillan Cancer Support: **0808 808 00 00** for specialist advice
 4. ☐ Gather medical evidence (see detailed sheets for what you need)
 
-**For Father-in-law (if planning to become full-time carer):**
+**For Partner (if planning to become full-time carer):**
 1. ☐ **DO NOT leave work yet** - wait until ESA/PIP claims are processed
 2. ☐ Speak to employer about:
    - Flexible working options
@@ -79,8 +79,8 @@ Complete information about each benefit is available in separate documents:
 1. ☐ Complete and return PIP and ESA application forms (help available from charities)
 2. ☐ Contact your local council about:
    - Council Tax Support/Reduction
-   - Social care assessment for mother-in-law
-   - Carer's assessment for father-in-law
+   - Social care assessment for patient
+   - Carer's assessment for partner
 3. ☐ Apply for NHS Low Income Scheme (form HC1) for help with health costs
 4. ☐ Check if you're entitled to Pension Credit (if over State Pension age)
 
@@ -91,7 +91,7 @@ Complete information about each benefit is available in separate documents:
 2. ☐ Apply for Carer's Credit to protect State Pension
 3. ☐ If you have a mortgage, investigate Support for Mortgage Interest (SMI)
 4. ☐ Contact utility companies about social tariffs/priority services register
-5. ☐ Investigate attendance allowance if mother-in-law is over State Pension age
+5. ☐ Investigate attendance allowance if patient is over State Pension age
 
 ---
 
@@ -273,7 +273,7 @@ This is often forgotten but can save hundreds of pounds:
 
 ## Protecting Your Finances Before Leaving Work
 
-### For Father-in-law: Critical Steps BEFORE Resigning
+### For Partner: Critical Steps BEFORE Resigning
 
 If you're considering leaving work to care full-time:
 
@@ -292,11 +292,11 @@ If you're considering leaving work to care full-time:
 3. **Speak to Your Employer**
    - Explain situation before resigning
    - Ask about compassionate leave policies
-   - Explore occupational sick pay for partner if applicable
+   - Explore occupational sick pay for patient if applicable
    - Check if pension contributions can continue
 
 4. **Timing of Resignation**
-   - **IDEAL**: Wait until partner's PIP and ESA are confirmed and in payment
+   - **IDEAL**: Wait until patient's PIP and ESA are confirmed and in payment
    - **THEN**: Apply for Carer's Allowance
    - **REASON**: Ensures continuous income and you know what you'll receive
    - Get specialist advice first from Citizens Advice or Macmillan
