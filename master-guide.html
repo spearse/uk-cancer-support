@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete Benefits and Resources Guide - UK Cancer Support</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Complete Benefits and Resources Guide</h1>
+        </div>
+    </header>
+
+    <main class="container">
+        <a href="index.html" class="back-link">← Back to Home</a>
+        <div class="content" id="content">
+            Loading...
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Information current for 2024/2025 tax year | Last updated: November 2024</p>
+        </div>
+    </footer>
+
+    <script>
+        fetch('MASTER_Benefits_and_Resources_Guide.md')
+            .then(response => response.text())
+            .then(text => {
+                document.getElementById('content').innerHTML = marked.parse(text);
+            })
+            .catch(error => {
+                document.getElementById('content').innerHTML = '<p>Error loading content. Please try again later.</p>';
+                console.error('Error:', error);
+            });
+    </script>
+</body>
+</html>
